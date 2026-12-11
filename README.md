@@ -20,9 +20,8 @@
    <p align="center"</p>
     <br>
     <br>
-    <br>
-    <br>
-    <br>
+      <br>
+      <br>
 <h2 align="center">┈‌ ⊹ ┈‌┉‌┈‌ ⊹ ┈‌┉‌┈‌  ꒰  ⭑  ꒱  ┈‌┉‌┈‌ ⊹ ┈‌┉‌┈‌ ⊹ ┈‌</h2>
    <img align="center" src="alyosha2.png" width="100%">
      <p align="center"</p>   
