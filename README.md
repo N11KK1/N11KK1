@@ -3,7 +3,7 @@
  <img align="left" src="alyosha3.png" width="50%">
 <p align="center"</p>
 𝙣𝙞𝙠𝙠𝙞 | 𝟭𝟴 𝙮.𝙤. | 𝙗𝙙𝙖𝙮 𝟯𝟭.𝟭𝟮.<br>
-𝟏𝒘𝟐 | 𝒔𝒐\𝒔𝒙𝟏𝟔𝟐 | 𝑳𝑽𝑭𝑬 | 𝑬𝑺𝑻𝑱<br>
+𝟏𝒘𝟐 | 𝒔𝒐\𝒔𝒑𝟏𝟔𝟯 | 𝑳𝑽𝑭𝑬 | 𝑬𝑺𝑻𝑱<br>
  <p align="left"</p>
 𝘮𝘢𝘺𝘣𝘣𝘣𝘦𝘦𝘦 𝘤+𝘩 𝘫𝘶𝘴𝘵 𝘢𝘴𝘬<br>
  <p align="center"</p>
